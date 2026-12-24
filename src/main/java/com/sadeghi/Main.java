@@ -39,20 +39,39 @@ public class Main {
 //                .allMatch(number -> number % 2 != 0);
 //        System.out.println(result);
 //
-        String text = "Hello java ";
-        System.out.println(removeSpaces(text));
+        //q3
+//        String text = "Hello java ";
+//        System.out.println(removeSpaces(text));
+
+        //q4
+
+        int[] numbers = {10, 20, 30, 40, 40};
+        int firstLargest = numbers[0];
+        int secondLargest = numbers[0];
+
+        for (int i = 0; i < numbers.length; i++) {
+            if (numbers[i] > firstLargest) {
+                secondLargest = firstLargest;
+                firstLargest = numbers[i];
+            } else if (numbers[i] > secondLargest && numbers[i] < firstLargest) {
+                secondLargest = numbers[i];
+            }
+        }
+        System.out.println("second largest number:" + secondLargest);
     }
     //q3.1
-    static String removeSpaces(String text) {
+    // static String removeSpaces(String text) {
 //        return text.chars()
 //                .filter(character -> !Character.isWhitespace(character))
 //                .collect(StringBuilder::new,
 //                        StringBuilder::appendCodePoint,
 //                        StringBuilder::append)
 //                .toString();
-        //q3.2
-        return text.replace(" ","");
+    //q3.2
+    // return text.replace(" ","");
 
 
-    }
+    //  }
+
+
 }
