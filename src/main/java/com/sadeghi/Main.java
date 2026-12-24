@@ -43,21 +43,30 @@ public class Main {
 //        String text = "Hello java ";
 //        System.out.println(removeSpaces(text));
 
-        //q4
+        //q5
 
-        int[] numbers = {10, 20, 30, 40, 40};
-        int firstLargest = numbers[0];
-        int secondLargest = numbers[0];
+//        int[] numbers = {10, 20, 30, 40, 40};
+//        int firstLargest = numbers[0];
+//        int secondLargest = numbers[0];
+//
+//        for (int i = 0; i < numbers.length; i++) {
+//            if (numbers[i] > firstLargest) {
+//                secondLargest = firstLargest;
+//                firstLargest = numbers[i];
+//            } else if (numbers[i] > secondLargest && numbers[i] < firstLargest) {
+//                secondLargest = numbers[i];
+//            }
+//        }
+//        System.out.println("second largest number:" + secondLargest);
 
-        for (int i = 0; i < numbers.length; i++) {
-            if (numbers[i] > firstLargest) {
-                secondLargest = firstLargest;
-                firstLargest = numbers[i];
-            } else if (numbers[i] > secondLargest && numbers[i] < firstLargest) {
-                secondLargest = numbers[i];
-            }
-        }
-        System.out.println("second largest number:" + secondLargest);
+        String s1 = "abc";
+        String s2 = "abc";
+        String s3 = new String("abc");
+        System.out.println("s1 == s2 is:" + (s1 == s2));
+        System.out.println("s1 == s3 is:" + (s1 == s3));
+        System.out.println("s1 == s2 is:" + s1 .equals(s2));
+        System.out.println("s1 == s3 is:" + s1 .equals(s3));
+
     }
     //q3.1
     // static String removeSpaces(String text) {
